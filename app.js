@@ -139,19 +139,19 @@
 
   function renderEducation() {
     return [el("ul", { class: "items plain" }, cv.education.map(function (e) {
-      return el("li", null, [el("span", { class: "year", text: e.period }), el("strong", { text: e.title }), " – " + e.org]);
+      return el("li", null, [el("span", { class: "year", text: e.period }), el("span", { class: "desc" }, [el("strong", { text: e.title }), " – " + e.org])]);
     }))];
   }
 
   function renderCerts(profile) {
     return splitList(cv.certificates, profile, function (c) {
-      return el("li", null, [el("span", { class: "year", text: c.year }), el("strong", { text: c.title }), c.org ? " – " + c.org : ""]);
+      return el("li", null, [el("span", { class: "year", text: c.year }), el("span", { class: "desc" }, [el("strong", { text: c.title }), c.org ? " – " + c.org : ""])]);
     }, "weitere Zertifikate", "plain");
   }
 
   function renderAwards(profile) {
     return splitList(cv.awards, profile, function (a) {
-      return el("li", null, [el("span", { class: "year", text: a.year }), el("strong", { text: a.title }), " – " + a.detail]);
+      return el("li", null, [el("span", { class: "year", text: a.year }), el("span", { class: "desc" }, [el("strong", { text: a.title }), " – " + a.detail])]);
     }, "weitere Auszeichnungen", "plain");
   }
 

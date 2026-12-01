@@ -9,6 +9,8 @@
  *   bde       – Vertrieb & Business Development
  *   energie   – Energie & Gebäudetechnik
  *   partner   – Partner-, Prozess- & Qualitätssteuerung
+ *   medtech   – MedTech & regulierte Software
+ *   messe     – Digitale Messe- & Eventkommunikation
  */
 window.CV = {
   person: {
@@ -43,18 +45,35 @@ window.CV = {
     {
       id: "marketing",
       label: "Marketing & Kommunikation",
-      source: "Entwurf (aus allen Varianten zusammengestellt)",
+      source: "261103",
       positioning: [
-        "Marken-, Messe- und Kongresskommunikation (IFA, ISH, SHK, medizinische Kongresse)",
-        "Content-Produktion, Digital Signage, 3D-Visualisierung",
-        "Markt- und Wettbewerbsanalyse, Markenpositionierung, Go-to-Market",
-        "Marketing-MBA (Steinbeis, NYU Stern, SDA Bocconi)",
+        "Kommunikation & Marketing",
+        "Marken-, Messe- und Eventkommunikation (IFA, ISH, e-world, Medica)",
+        "Energiebranche (Glen Dimplex, RWE als Kunde, IoT für Energieanlagen)",
+        "Go-to-Market für B2B und Industrie",
+        "Komplexe technische Themen verständlich aufbereiten"
+      ],
+      summary: [
+        "Marketing-MBA und BA Media and Marketing mit über 20 Jahren Erfahrung in Marketing, Marken- und Eventkommunikation, davon 15 Jahre als Gründer und Geschäftsführer zweier Unternehmen für digitale Kommunikation (2001–2016). Danach Produktmanagement und Beratung in Energie, IoT und Industrie, in denen ich komplexe technische Zusammenhänge für Kunden und Management verständlich aufbereitet habe.",
+        "Internationale Messe-, Event- und Kongresskommunikation (IFA, ISH, SHK, Medica, e-world) in Europa, USA und Südamerika: Konzeption, Planung und Durchführung sowie Betreuung von Schlüsselkunden wie RWE, Loewe, Hoffmann-La Roche, Novartis und Amgen. Branchen: Energie, Medizintechnik, Consumer Electronics.",
+        "Erfolge: mehrfach ausgezeichnete Interfaces (Red Dot, German Design Award, IF Design Award, German Brand Award); Markenpositionierung und Wettbewerbsanalysen bei Glen Dimplex. Verhandlungssicheres Englisch. Führerschein Klasse B."
+      ]
+    },
+    {
+      id: "messe",
+      label: "Digitale Messekommunikation",
+      source: "Entwurf (aus 260911 und 261103 zusammengestellt)",
+      positioning: [
+        "Digitale Messe-, Event- und Kongresskommunikation",
+        "Digital Signage, LED-Wände, 3D-Visualisierung, interaktive Exponate",
+        "Messen: IFA, ISH, SHK, Medica, e-world",
+        "Branchen: Medizintechnik, Energie, Consumer Electronics",
         "15 Jahre Gründer und Geschäftsführer"
       ],
       summary: [
-        "Marketing-MBA (Steinbeis Hochschule, NYU Stern, SDA Bocconi) mit über 20 Jahren Erfahrung in Marken-, Messe- und Produktkommunikation. Als Gründer und Geschäftsführer zweier Unternehmen für digitale Kommunikation (2001–2016) habe ich Marken- und Messeprojekte für Loewe, Glen Dimplex, RWE, Hoffmann-La Roche, Novartis und Amgen verantwortet: von IFA, ISH und SHK bis zu medizinischen Kongressen in Europa, den USA und Südamerika.",
-        "Seit 2016 verbinde ich Marketing und Produkt: Markenpositionierung, Wettbewerbsanalysen und Go-to-Market-Strategien für digitale Produkte, Kundeninterviews und die Aufbereitung der Ergebnisse für Management und Vertrieb.",
-        "Erfolge: mehrfach ausgezeichnete Produkte und Interfaces (Red Dot, German Design Award, German Brand Award, IF Design Award); Kundenzufriedenheit einer Software mit 150+ Installationen von 68 % auf 94 % gesteigert. Verhandlungssicheres Englisch. Führerschein Klasse B, reisebereit."
+        "20 Jahre Erfahrung in internationalen Messe-, Event- und Kongressprojekten, inklusive strategischer Konzeptentwicklung, Brand Experience, digitaler Produktinszenierung und cross-funktionaler Teamführung. Als Gründer und Geschäftsführer zweier Unternehmen für digitale Kommunikation (2001–2016) habe ich Messen wie IFA, ISH, SHK, Medica und e-world sowie medizinische Kongresse und Präparate-Konferenzen konzipiert und umgesetzt, in Europa, den USA und Südamerika.",
+        "Schwerpunkt digitale Exponate: 3D-Visualisierung, interaktive Erlebnisformate, Digital Signage, LED-Wände und Content-Produktion, für Schlüsselkunden wie RWE, Loewe, Glen Dimplex, Hoffmann-La Roche, Novartis und Amgen. Seit 2016 Produktmanagement für vernetzte Produkte, deren Inszenierung auf Messen und im Vertrieb ich mitverantwortet habe.",
+        "Erfolge: mehrfach ausgezeichnete Interfaces (Red Dot, German Design Award, IF Design Award, German Brand Award). Marketing-MBA (Steinbeis, NYU Stern, SDA Bocconi). Verhandlungssicheres Englisch. Führerschein Klasse B, reisebereit."
       ]
     },
     {
@@ -72,6 +91,23 @@ window.CV = {
         "Marketing-MBA mit über 10 Jahren Erfahrung als Senior Product Manager und Product Owner für Web-Apps, Plattformen und vernetzte Produkte. Ich verantworte Produktbereiche von der Discovery bis zum Release: Nutzerinterviews, Hypothesen, Priorisierung und Umsetzung mit internen Teams und externen Entwicklungspartnern. Ideen setze ich mit KI-Tools selbst in funktionsfähige Prototypen um.",
         "Bildung ist mein zweites Standbein: wirtschaftspädagogische Grundqualifikation (Universität Duisburg-Essen), Zertifikat Digitalisierung in Bildungs- und Beratungseinrichtungen (IU, 2026) mit Anwendung des 4C/ID-Modells sowie ehrenamtliche Bildungsarbeit als Botschafter der Foodsharing Akademie.",
         "Erfolge: Kundenzufriedenheit einer Software mit 150+ Installationen von 68 % auf 94 % gesteigert; mehrfach ausgezeichnete Produkt-Interfaces (Red Dot, German Design Award, IF Design Award). Zertifiziert in EU AI Act (Art. 4), Power BI Data Analyst, Agile Scrum und Software Product Management (University of Alberta)."
+      ]
+    },
+    {
+      id: "medtech",
+      label: "MedTech & regulierte Software",
+      source: "260911",
+      positioning: [
+        "Senior Product Manager",
+        "MedTech & regulierte Software (MDR IIa, ISO 13485)",
+        "IoT-Experte (Ex-Liebherr, Glen Dimplex, Brunel)",
+        "Cloud-native Produkte (Azure/AWS) mit Design Thinking & Agile",
+        "Certified Professional for Medical Software"
+      ],
+      summary: [
+        "Marketing-MBA mit über 10 Jahren Führungs-, Product-Management- und Beratungserfahrung in MedTech, IoT und Energie. Spezialist für regulierte Software (MDR/CE), Customer Experience und Go-to-Market-Strategien.",
+        "Bei Milon Industries habe ich die Neuentwicklung einer Therapieplattform als aktives Medizinprodukt (MDR IIa) verantwortet; als Berater begleite ich ein MedTech-Startup bei MDR-Re-Zertifizierung und ISO 13485 Compliance. Bei Liebherr war ich PO für IoT-Kühlgeräte unter anderem für Labor, Pharma und Gesundheit (IEC 61010-1). Davor 20 Jahre Kommunikation für Pharma- und MedTech-Kunden wie Hoffmann-La Roche, Novartis und Amgen, inklusive medizinischer Kongresse und der Medica.",
+        "Erfolge: Kundenzufriedenheit einer Software mit 150+ Installationen von 68 % auf 94 % gesteigert; Award-gekrönte Interfaces. Zertifiziert als Certified Professional for Medical Software und im EU AI Act (Art. 4). Verhandlungssicheres Englisch."
       ]
     },
     {
@@ -139,23 +175,23 @@ window.CV = {
       title: "Freiberuflicher Senior Product Manager & Interim Head of Product",
       org: "bundesweit",
       period: "Erst- bzw. Zweittätigkeit seit 2013",
-      tags: ["produkt", "bde", "energie", "partner", "bildung", "marketing"],
+      tags: ["produkt", "bde", "energie", "partner", "bildung", "marketing", "medtech", "messe"],
       items: [
-        { text: "2025: Produkt „tapquarter“ (Tankstellen-Management) nach Ende der ANÜ eigenständig bis zum Launch gebracht, inkl. Migration der Bestandskunden und Messeauftritten.", tags: ["produkt", "bde", "energie", "partner", "marketing"] },
-        { text: "Konzeption einer cloud-nativen IoT-Monitoring-Lösung für dezentrale Energieanlagen (AWS/Azure-Integration, No-Code-Prototypen mit bubble.io, Cursor, Vercel).", tags: ["produkt", "energie"] },
+        { text: "2025: Produkt „tapquarter“ (Tankstellen-Management) nach Ende der ANÜ eigenständig bis zum Launch gebracht, inkl. Migration der Bestandskunden und Messeauftritten.", tags: ["produkt", "bde", "energie", "partner", "marketing", "messe"] },
+        { text: "Konzeption einer cloud-nativen IoT-Monitoring-Lösung für dezentrale Energieanlagen (AWS/Azure-Integration, No-Code-Prototypen mit bubble.io, Cursor, Vercel).", tags: ["produkt", "energie", "medtech"] },
         { text: "Go-to-Market-Strategie für Sensorik in Industrie 4.0 (Marktanalyse, Wireframing mit Balsamiq).", tags: ["produkt", "bde", "marketing"] },
-        { text: "Beratung MedTech-Startup bei MDR-Re-Zertifizierung und ISO 13485 Compliance (Internal Audit, Customer Interviews, AI-Requirements Engineering).", tags: ["produkt", "bildung", "partner"] },
-        { text: "Cut-Over-Management.", tags: ["produkt"] }
+        { text: "Beratung MedTech-Startup bei MDR-Re-Zertifizierung und ISO 13485 Compliance (Internal Audit, Customer Interviews, AI-Requirements Engineering).", tags: ["produkt", "bildung", "partner", "medtech"] },
+        { text: "Cut-Over-Management.", tags: ["produkt", "medtech"] }
       ]
     },
     {
       title: "Senior Product Manager",
       org: "in ANÜ der Brunel GmbH, Dortmund",
       period: "Nov 2023 – Mai 2025",
-      tags: ["produkt", "bde", "partner"],
+      tags: ["produkt", "bde", "partner", "medtech"],
       items: [
-        { text: "Modernisierung der 15 Jahre alten SAP-Software „Service Station Cockpit“ (150+ Installationen) auf Laravel/Symfony + AWS; LTS-Konzept eingeführt, Kundenzufriedenheit von 68 % auf 94 %.", tags: ["produkt", "bde", "partner", "energie", "bildung", "marketing"] },
-        { text: "Discovery mit Customer Interviews und Design Thinking, strategische Marktanalyse; Wireframing (Balsamiq), AI-gestütztes Requirements Engineering, No-Code-Prototypen (bubble.io).", tags: ["produkt", "bildung", "bde", "marketing"] },
+        { text: "Modernisierung der 15 Jahre alten SAP-Software „Service Station Cockpit“ (150+ Installationen) auf Laravel/Symfony + AWS; LTS-Konzept eingeführt, Kundenzufriedenheit von 68 % auf 94 %.", tags: ["produkt", "bde", "partner", "energie", "bildung", "marketing", "medtech"] },
+        { text: "Discovery mit Customer Interviews und Design Thinking, strategische Marktanalyse; Wireframing (Balsamiq), AI-gestütztes Requirements Engineering, No-Code-Prototypen (bubble.io).", tags: ["produkt", "bildung", "bde", "marketing", "medtech"] },
         { text: "Grundlagen ABAP/Fiori UI; Überführung Bestandsinstallationen in LTS.", tags: ["produkt"] }
       ]
     },
@@ -163,21 +199,21 @@ window.CV = {
       title: "Product Management Digital",
       org: "Milon Industries, Augsburg",
       period: "Jan 2022 – Jul 2023",
-      tags: ["produkt", "bildung"],
+      tags: ["produkt", "bildung", "medtech"],
       items: [
-        { text: "Weiterentwicklung Web-App für Fitnessstudios und Mitglieder.", tags: ["produkt"] },
-        { text: "Neuentwicklung Therapieplattform als aktives Medizinprodukt (MDR IIa); Kriterien-Ermittlung für Cloud-Speicher (AWS, Veeva, eigenes Hosting).", tags: ["produkt", "bildung"] },
-        { text: "Software-Entscheidungen für Endgeräte: .NET Core 6 vs. Flutter vs. REACT/MUI.", tags: ["produkt"] }
+        { text: "Weiterentwicklung Web-App für Fitnessstudios und Mitglieder.", tags: ["produkt", "medtech"] },
+        { text: "Neuentwicklung Therapieplattform als aktives Medizinprodukt (MDR IIa); Kriterien-Ermittlung für Cloud-Speicher (AWS, Veeva, eigenes Hosting).", tags: ["produkt", "bildung", "medtech"] },
+        { text: "Software-Entscheidungen für Endgeräte: .NET Core 6 vs. Flutter vs. REACT/MUI.", tags: ["produkt", "medtech"] }
       ]
     },
     {
       title: "Product Owner (PO) IoT für Business/Industry Kühlgeräte",
       org: "Liebherr Kühlgeräte, Ulm",
       period: "Sep 2020 – Dez 2021",
-      tags: ["produkt", "partner"],
+      tags: ["produkt", "partner", "medtech"],
       items: [
-        { text: "PO für IoT Hard-/Software (Gastro, Bäckerei, Forschung/Gesundheit, Labor/Pharma; nach IEC 61010-1 und HACCP-Anforderungen an Temperaturüberwachung und Dokumentation).", tags: ["produkt", "partner"] },
-        { text: "Technologische Basis: ESP32, FreeRTOS, MS Azure.", tags: ["produkt"] },
+        { text: "PO für IoT Hard-/Software (Gastro, Bäckerei, Forschung/Gesundheit, Labor/Pharma; nach IEC 61010-1 und HACCP-Anforderungen an Temperaturüberwachung und Dokumentation).", tags: ["produkt", "partner", "medtech"] },
+        { text: "Technologische Basis: ESP32, FreeRTOS, MS Azure.", tags: ["produkt", "medtech"] },
         { text: "PO für Sensoren in Fremdgeräten und Raumüberwachung (Sub-GHz-Funkstrecke).", tags: ["produkt", "partner"] }
       ]
     },
@@ -196,11 +232,11 @@ window.CV = {
       title: "Product Lifecycle Manager Digital",
       org: "Glen Dimplex Deutschland, Kulmbach",
       period: "Juli 2016 – Sep 2019",
-      tags: ["produkt", "energie", "bde", "marketing"],
+      tags: ["produkt", "energie", "bde", "marketing", "messe"],
       items: [
         { text: "Mitarbeit im Ausschuss Digitale Heizung des Bundesverbands der Deutschen Heizungsindustrie (BDH).", tags: ["energie"] },
         { text: "Betreuung des Fachgroßhandels (u. a. GC-Gruppe, Richter+Frenzel) für die digitale Produktlinie.", tags: ["bde"] },
-        { text: "PO/PM für IoT-Anbindung Wärmepumpenserie „System M“ (Raspberry Pi, Ubuntu, REACT, MS Azure); Award-gekröntes Interface.", tags: ["produkt", "energie", "marketing"] },
+        { text: "PO/PM für IoT-Anbindung Wärmepumpenserie „System M“ (Raspberry Pi, Ubuntu, REACT, MS Azure); Award-gekröntes Interface.", tags: ["produkt", "energie", "marketing", "messe"] },
         { text: "Einführung Informatica MDM mit Osudio; PO/PM für Wärmepumpen-App (REACT).", tags: ["produkt", "energie", "partner"] },
         { text: "Wettbewerbsanalysen (Lumira/Tableau), Markenpositionierung (miro), UX-Wireframes (XD/Sketch).", tags: ["produkt", "marketing", "bde", "energie"] }
       ]
@@ -210,12 +246,12 @@ window.CV = {
       org: "Digitaloffice GmbH im Unternehmensverbund der Brandoffice GmbH",
       period: "Jan 2011 – Juni 2016",
       subtitle: "Markenberatung & Messe-/Eventkommunikation für Loewe und Glen Dimplex",
-      tags: ["marketing", "bde", "partner", "energie"],
+      tags: ["marketing", "bde", "partner", "energie", "messe"],
       items: [
-        { text: "Führung großer Marken- und Messeprojekte wie IFA, ISH, SHK sowie weltweite Vertriebs-Events.", tags: ["marketing", "bde", "energie", "partner"] },
-        { text: "Verantwortung für Digital Signage, LED-Wände, Produktinszenierungen und Content-Produktion.", tags: ["marketing", "bildung"] },
-        { text: "Steuerung von Marketing- und Vertriebsinitiativen mit Fokus auf produktzentrierte Erlebnisse.", tags: ["marketing", "bde"] },
-        { text: "Ab 2016 fest bei Glen Dimplex: inhaltliche Verantwortung für HUDs, Smart Devices und deren Integration in Messe- und Vertriebsszenarien.", tags: ["marketing", "produkt", "energie"] }
+        { text: "Führung großer Marken- und Messeprojekte wie IFA, ISH, SHK sowie weltweite Vertriebs-Events.", tags: ["marketing", "bde", "energie", "partner", "messe"] },
+        { text: "Verantwortung für Digital Signage, LED-Wände, Produktinszenierungen und Content-Produktion.", tags: ["marketing", "bildung", "messe"] },
+        { text: "Steuerung von Marketing- und Vertriebsinitiativen mit Fokus auf produktzentrierte Erlebnisse.", tags: ["marketing", "bde", "messe"] },
+        { text: "Ab 2016 fest bei Glen Dimplex: inhaltliche Verantwortung für HUDs, Smart Devices und deren Integration in Messe- und Vertriebsszenarien.", tags: ["marketing", "produkt", "energie", "messe"] }
       ]
     },
     {
@@ -223,13 +259,13 @@ window.CV = {
       org: "Synap GmbH Neue Medien im Unternehmensverbund der UNICBLUE",
       period: "Jan 2001 – Dez 2010",
       subtitle: "3D-Kommunikation & digitale Exponate",
-      tags: ["marketing", "bildung", "bde", "partner"],
+      tags: ["marketing", "bildung", "bde", "partner", "messe", "medtech"],
       items: [
-        { text: "Kundenakquise, Betreuung Schlüsselkunden, Geschäftsführung (Personal, Finanzen, Strategie).", tags: ["bde", "partner", "energie"] },
-        { text: "Verantwortung für digitale Messe- und Kongresskommunikation für RWE, Hoffmann-La Roche, Novartis, Amgen, Loewe.", tags: ["marketing", "bildung", "energie", "bde"] },
-        { text: "Konzeption & Umsetzung von Messeständen, medizinischen Kongressen, Präparate-Konferenzen und internationalen Produktpräsentationen.", tags: ["marketing", "bildung"] },
-        { text: "Entwicklung digitaler Erlebnisformate (3D-Visualisierung, interaktive Exponate).", tags: ["marketing", "bildung"] },
-        { text: "Internationale Durchführung: Berlin, Barcelona, Oslo, Stockholm, Monaco, Wien, Zürich, Philadelphia, Rio de Janeiro.", tags: ["marketing", "bde", "partner"] }
+        { text: "Kundenakquise, Betreuung Schlüsselkunden, Geschäftsführung (Personal, Finanzen, Strategie).", tags: ["bde", "partner", "energie", "messe"] },
+        { text: "Verantwortung für digitale Messe- und Kongresskommunikation für RWE, Hoffmann-La Roche, Novartis, Amgen, Loewe.", tags: ["marketing", "bildung", "energie", "bde", "messe", "medtech"] },
+        { text: "Konzeption & Umsetzung von Messeständen, medizinischen Kongressen, Präparate-Konferenzen und internationalen Produktpräsentationen.", tags: ["marketing", "bildung", "messe", "medtech"] },
+        { text: "Entwicklung digitaler Erlebnisformate (3D-Visualisierung, interaktive Exponate).", tags: ["marketing", "bildung", "messe"] },
+        { text: "Internationale Durchführung: Berlin, Barcelona, Oslo, Stockholm, Monaco, Wien, Zürich, Philadelphia, Rio de Janeiro.", tags: ["marketing", "bde", "partner", "messe"] }
       ]
     }
   ],
@@ -241,23 +277,23 @@ window.CV = {
 
   certificates: [
     { year: "2026", title: "Digitalisierung in Bildungs- und Beratungseinrichtungen", org: "IU Academy", tags: ["bildung", "produkt"] },
-    { year: "2025", title: "Sicherer Umgang mit EU AI Act Art. 4", org: "K11", tags: ["produkt", "bildung"] },
-    { year: "2023", title: "Agile Scrum Fundamentals", org: "Exin", tags: ["produkt"] },
+    { year: "2025", title: "Sicherer Umgang mit EU AI Act Art. 4", org: "K11", tags: ["produkt", "bildung", "medtech"] },
+    { year: "2023", title: "Agile Scrum Fundamentals", org: "Exin", tags: ["produkt", "medtech"] },
     { year: "2023", title: "Microsoft Power BI Data Analyst", org: "New Horizons", tags: ["bde", "partner", "produkt", "marketing"] },
     { year: "2023", title: "Azure Data Fundamentals", org: "Microsoft Certified", tags: ["produkt"] },
-    { year: "2023", title: "Azure Fundamentals", org: "Microsoft Certified", tags: ["produkt", "energie"] },
-    { year: "2022", title: "Certified Professional for Medical Software", org: "Certible", tags: ["produkt", "partner"] },
-    { year: "2021", title: "Software Product Management", org: "University of Alberta", tags: ["produkt"] },
+    { year: "2023", title: "Azure Fundamentals", org: "Microsoft Certified", tags: ["produkt", "energie", "medtech"] },
+    { year: "2022", title: "Certified Professional for Medical Software", org: "Certible", tags: ["produkt", "partner", "medtech"] },
+    { year: "2021", title: "Software Product Management", org: "University of Alberta", tags: ["produkt", "medtech"] },
     { year: "2019", title: "Pädagogische Grundqualifikation Wirtschaftspädagogik", org: "Universität Duisburg-Essen", tags: ["bildung"] },
     { year: "", title: "Microsoft Learn Level 7, 40 Badges, 16 Trophäen", org: "Microsoft", tags: ["produkt"] }
   ],
 
   awards: [
-    { year: "2018", title: "Red Dot Award", detail: "User Interface System M, Glen Dimplex Deutschland", tags: ["produkt", "energie", "marketing"] },
-    { year: "2018", title: "German Design Award (Winner)", detail: "System M, Heizung & Badezimmer, Glen Dimplex Deutschland", tags: ["produkt", "energie", "marketing"] },
-    { year: "2017", title: "German Brand Award (Winner)", detail: "Interface für Wärmepumpen, Heizung & Badezimmer Connectivity, Glen Dimplex Deutschland", tags: ["energie", "marketing", "bde"] },
-    { year: "2016", title: "IF Design Award", detail: "SmartRoomHeating App, Glen Dimplex Deutschland", tags: ["produkt", "energie", "marketing"] },
-    { year: "2012", title: "Red Dot: Best of the best", detail: "Loewe Assist Media App, Loewe Technologies, Kronach", tags: ["marketing", "produkt"] }
+    { year: "2018", title: "Red Dot Award", detail: "User Interface System M, Glen Dimplex Deutschland", tags: ["produkt", "energie", "marketing", "messe", "medtech"] },
+    { year: "2018", title: "German Design Award (Winner)", detail: "System M, Heizung & Badezimmer, Glen Dimplex Deutschland", tags: ["produkt", "energie", "marketing", "messe"] },
+    { year: "2017", title: "German Brand Award (Winner)", detail: "Interface für Wärmepumpen, Heizung & Badezimmer Connectivity, Glen Dimplex Deutschland", tags: ["energie", "marketing", "bde", "messe"] },
+    { year: "2016", title: "IF Design Award", detail: "SmartRoomHeating App, Glen Dimplex Deutschland", tags: ["produkt", "energie", "marketing", "messe"] },
+    { year: "2012", title: "Red Dot: Best of the best", detail: "Loewe Assist Media App, Loewe Technologies, Kronach", tags: ["marketing", "produkt", "messe"] }
   ],
 
   more: [

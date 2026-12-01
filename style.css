@@ -104,7 +104,8 @@ ul.items { margin: 0 0 6px; padding-left: 20px; }
 ul.items li { margin: 3px 0; }
 ul.items.muted { color: var(--muted); }
 ul.items.plain { list-style: none; padding-left: 0; }
-.year { display: inline-block; min-width: 7.5em; margin-right: 6px; color: var(--muted); font-variant-numeric: tabular-nums; }
+ul.items.plain li { display: grid; grid-template-columns: 7.5em 1fr; column-gap: 6px; }
+.year { color: var(--muted); font-variant-numeric: tabular-nums; }
 
 .more > summary, .sub > summary { display: flex; gap: 8px; color: var(--accent); font-size: 0.9rem; padding: 4px 0; }
 .sub { border-left: 3px solid var(--accent-soft); padding-left: 12px; margin: 8px 0; }
@@ -130,7 +131,7 @@ ul.items.plain { list-style: none; padding-left: 0; }
   .chip { white-space: nowrap; }
   .actions { flex-wrap: wrap; }
   .actions button { padding: 5px 9px; font-size: 0.82rem; }
-  .year { display: block; min-width: 0; }
+  ul.items.plain li { grid-template-columns: 1fr; }
 }
 
 @media print {

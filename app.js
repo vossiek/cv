@@ -67,7 +67,7 @@
     var pos = document.getElementById("positioning");
     pos.textContent = p
       ? p.positioning.join(" · ")
-      : "Produktmanagement · Marketing & Kommunikation · Business Development · Digital Learning · Energie & Gebäudetechnik";
+      : "Produktmanagement · MedTech · Marketing & Kommunikation · Digitale Messekommunikation · Business Development · Digital Learning · Energie & Gebäudetechnik";
 
     var contact = document.getElementById("contact");
     contact.textContent = "";

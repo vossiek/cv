@@ -45,6 +45,14 @@ a { color: var(--accent); }
   margin-top: -70px; background: var(--pink);
 }
 
+.hero-slim { padding-top: 132px; padding-bottom: 20px; }
+.hero-slim .back { margin: 0 0 6px; font-size: 0.92rem; }
+
+/* Rechtliches */
+.legal { padding-top: 24px; padding-bottom: 8px; }
+.legal-section { padding: 16px 22px 4px; }
+.legal-section h2 { margin: 0 0 8px; font-size: 1.1rem; }
+
 /* Werkzeugleiste */
 .toolbar {
   position: sticky; top: 0; z-index: 5;

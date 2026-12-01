@@ -1,5 +1,5 @@
 /*
- * CV-Daten von Henry Vossiek.
+ * CV-Daten von Henry Voßiek.
  * Quelle: die angepassten CV-Varianten (Stand Nov 2026), zusammengeführt.
  *
  * Cluster-Kürzel (tags):
@@ -14,7 +14,7 @@
  */
 window.CV = {
   person: {
-    name: "Henry Vossiek",
+    name: "Henry Voßiek",
     city: "Dortmund",
     email: "vossiek@gmail.com",
     links: [

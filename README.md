@@ -1,4 +1,4 @@
-# CV – Henry Vossiek
+# CV – Henry Voßiek
 
 Statische, aufklappbare Lebenslauf-Seite ohne Build-Schritt.
 

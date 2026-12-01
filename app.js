@@ -166,7 +166,7 @@
   function render() {
     var profile = currentProfile();
     var p = profileById(profile);
-    document.title = "Henry Vossiek – Lebenslauf" + (p ? " · " + p.label : "");
+    document.title = "Henry Voßiek – Lebenslauf" + (p ? " · " + p.label : "");
     renderHeader(profile);
     renderProfiles(profile);
 

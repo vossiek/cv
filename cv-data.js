@@ -21,7 +21,7 @@ window.CV = {
       { label: "LinkedIn", url: "https://linkedin.com/in/vossiek" },
       { label: "XING", url: "https://www.xing.com/profile/Henry_Vossiek/cv" }
     ],
-    mantra: "Balancing Values"
+    values: "Respect – Reflect – Rework"
   },
 
   profiles: [
